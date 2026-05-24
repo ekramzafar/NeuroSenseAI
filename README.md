@@ -2,77 +2,65 @@
 
 AI that listens beyond words.
 
-NeuroSense AI is a human-centered stress insight assistant powered by Gemma.
-
-## Problem
-
-Students and professionals frequently experience:
-
-- Stress
-- Anxiety
-- Emotional pressure
-- Burnout
-
-Traditional chat systems often provide generic responses without contextual understanding.
-
-NeuroSense AI aims to generate meaningful emotional insights through AI.
-
----
+NeuroSense AI is a human-centered stress insight assistant powered by Gemma. It analyzes conversational inputs to identify emotional patterns, estimate stress indicators, and generate supportive recommendations.
 
 ## Features
 
-✅ Emotional analysis
+- 💬 Emotional analysis
+- 📊 Stress trend dashboard
+- 🔒 Privacy-first design
+- 🧠 Context-aware understanding
+- 📈 Session insights
 
-✅ Stress insight generation
+## Why I Built This
 
-✅ Personalized recommendations
+Traditional chat systems often generate generic responses and struggle to understand emotional context.
 
-✅ Dashboard visualization
+NeuroSense AI attempts to go beyond text and understand the emotional signals hidden in conversations.
 
-✅ Session history tracking
+Example:
 
-✅ Privacy-focused design
+Input:
 
----
+"I have exams tomorrow and feel overwhelmed"
 
-## Why Gemma?
+Output:
 
-Gemma was selected because it provides:
-
-- Strong contextual understanding
-- Human-like reasoning
-- Efficient deployment
-- Flexible AI experiences
-
----
+- Stress Level: High
+- Emotion: Anxiety / Overwhelmed
+- Explanation
+- Personalized recommendations
 
 ## System Architecture
 
-```text
-User
- ↓
+User Input
+↓
 NeuroSense Interface
- ↓
-Gemma AI Processing
- ↓
+↓
+Gemma Processing
+↓
 Emotion Analysis
- ↓
+↓
 Stress Insights
- ↓
+↓
 Dashboard Visualization
-```
 
-## Technology Stack
+## Tech Stack
 
+- Python
 - Streamlit
+- Gemma
+- OpenRouter API
 - SQLite
 - Plotly
-- Python
-- Gemma
 
-## Future Improvements
+## Live Demo
 
-- Voice analysis
-- Multilingual support
-- Wearable integration
-- Personalized insights
+Hugging Face:
+https://huggingface.co/spaces/ekram7/NeuroSenseAI
+
+## Installation
+
+```bash
+pip install -r requirements.txt
+streamlit run app.py
