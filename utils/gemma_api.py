@@ -14,7 +14,6 @@ client = OpenAI(
 def analyze_with_gemma(text):
 
     try:
-
         completion = client.chat.completions.create(
 
             model="google/gemma-3-27b-it",
@@ -22,8 +21,7 @@ def analyze_with_gemma(text):
             messages=[
                 {
                     "role":"system",
-                    "content":
-                    """
+                    "content":"""
 You are an emotional analysis assistant.
 
 Return:
@@ -44,5 +42,4 @@ Recommendations:
         return completion.choices[0].message.content
 
     except Exception as e:
-
         return f"Error: {str(e)}"
