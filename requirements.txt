@@ -3,3 +3,5 @@ plotly
 pandas
 requests
 google-generativeai
+openai
+python-dotenv
