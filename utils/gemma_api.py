@@ -2,7 +2,7 @@ from openai import OpenAI
 
 client = OpenAI(
     base_url="https://openrouter.ai/api/v1",
-    api_key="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"
+    api_key="your api key"
 )
 
 def analyze_with_gemma(text):
